@@ -1,0 +1,4 @@
+Django==5.2.6
+# If you used any other packages in your project, add them here.
+# Example:
+# psycopg2-binary==2.9.6
